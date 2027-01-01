@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-31 11:16",
+ "generated": "2027-01-01 11:30",
  "market_ok": false,
- "kospi": 5238.44,
+ "kospi": 5177.8,
  "failed": [
   "대한광통신"
  ],
@@ -35,6 +35,21 @@
    "name": "효성중공업",
    "sector": "전력",
    "code": "298040.KS"
+  },
+  {
+   "price": 575000,
+   "trend": 3,
+   "status": "관망 (추세 3/8)",
+   "tone": "x",
+   "pivot": 619000,
+   "buy_hi": 649950,
+   "stop": 576246,
+   "target": 743543,
+   "volx": 0.47,
+   "dist": -7.1,
+   "name": "HD현대일렉트릭",
+   "sector": "전력",
+   "code": "267260.KS"
   },
   {
    "price": 141300,
@@ -110,21 +125,6 @@
    "name": "빛과전자",
    "sector": "광통신",
    "code": "069540.KQ"
-  },
-  {
-   "price": 575000,
-   "trend": 2,
-   "status": "관망 (추세 2/8)",
-   "tone": "x",
-   "pivot": 619000,
-   "buy_hi": 649950,
-   "stop": 576246,
-   "target": 743543,
-   "volx": 0.47,
-   "dist": -7.1,
-   "name": "HD현대일렉트릭",
-   "sector": "전력",
-   "code": "267260.KS"
   },
   {
    "price": 162000,
